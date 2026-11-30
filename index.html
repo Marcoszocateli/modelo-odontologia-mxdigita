@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OdontoPrime — Odontologia Especializada em Muriaé | Modelo Demonstrativo</title>
+  <meta name="description" content="Clínica odontológica especializada em implantes, estética dental, ortodontia, endodontia e atendimento de urgência em Muriaé - MG." />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              500: '#14b8a6',
+              600: '#0d9488',
+              700: '#0f766e',
+              900: '#134e4a',
+            },
+            navy: {
+              800: '#1e293b',
+              900: '#0f172a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
+
+  <!-- Barra de Aviso Modelo Demonstrativo -->
+  <div class="bg-navy-900 text-slate-200 text-xs py-2 px-4 text-center border-b border-slate-800">
+    <span class="inline-flex items-center gap-1.5 font-medium">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      Modelo Demonstrativo Oficial — Desenvolvido por <strong class="text-white">MXDIGITAL AUTOMATIZE</strong>
+    </span>
+  </div>
+
+  <!-- 1. HEADER / NAVEGAÇÃO -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2.5 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white shadow-md shadow-brand-500/20 group-hover:scale-105 transition">
+            <i data-lucide="sparkles" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <span class="text-xl font-extrabold tracking-tight text-navy-900 block leading-none">Odonto<span class="text-brand-600">Prime</span></span>
+            <span class="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Odontologia Especializada</span>
+          </div>
+        </a>
+
+        <!-- Menu Desktop -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+          <a href="#especialidades" class="hover:text-brand-600 transition">Tratamentos</a>
+          <a href="#sobre" class="hover:text-brand-600 transition">A Clínica</a>
+          <a href="#equipe" class="hover:text-brand-600 transition">Especialistas</a>
+          <a href="#avaliacoes" class="hover:text-brand-600 transition">Avaliações</a>
+          <a href="#localizacao" class="hover:text-brand-600 transition">Localização</a>
+        </nav>
+
+        <!-- CTA Header -->
+        <div class="flex items-center gap-3">
+          <a href="https://wa.me/5532999990000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20cl%C3%ADnica." target="_blank" rel="noopener"
+             class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold px-5 py-2.5 rounded-full shadow-lg shadow-emerald-600/25 transition transform hover:-translate-y-0.5">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Agendar Consulta</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO SECTION (ALTA CONVERSÃO) -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-brand-50/70 via-white to-slate-50 pt-12 pb-20 lg:pt-20 lg:pb-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Texto Principal -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-white border border-brand-200 text-brand-700 px-3.5 py-1.5 rounded-full text-xs font-bold shadow-sm">
+            <i data-lucide="shield-check" class="w-4 h-4 text-brand-600"></i>
+            <span>Atendimento Humanizado &amp; Urgência Odontológica em Muriaé</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold text-navy-900 leading-[1.12] tracking-tight">
+            Sorrisos saudáveis com <span class="text-brand-600">tecnologia, conforto</span> e atendimento especializado.
+          </h1>
+
+          <p class="text-lg text-slate-600 leading-relaxed max-w-2xl">
+            Especialistas em implantes, estética dental, ortodontia, canal e clínica geral prontos para cuidar de você e da sua família com horários flexíveis e agendamento rápido pelo WhatsApp.
+          </p>
+
+          <!-- Botões de Ação -->
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="https://wa.me/5532999990000?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"
+               class="inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base px-8 py-4 rounded-2xl shadow-xl shadow-emerald-600/25 transition transform hover:-translate-y-0.5">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <span>Agendar Avaliação pelo WhatsApp</span>
+            </a>
+
+            <a href="#especialidades"
+               class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-navy-900 font-bold text-base px-7 py-4 rounded-2xl border border-slate-200 shadow-sm transition">
+              <span>Conhecer Tratamentos</span>
+              <i data-lucide="arrow-down" class="w-4 h-4 text-slate-500"></i>
+            </a>
+          </div>
+
+          <!-- Prova Social Rápida -->
+          <div class="pt-4 flex flex-wrap items-center gap-6 text-sm text-slate-600">
+            <div class="flex items-center gap-1.5">
+              <div class="flex text-amber-400">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <span class="font-bold text-navy-900">5.0 no Google</span>
+            </div>
+            <span class="hidden sm:inline text-slate-300">|</span>
+            <div class="flex items-center gap-2">
+              <i data-lucide="clock" class="w-4 h-4 text-brand-600"></i>
+              <span>Plantão e horários flexíveis</span>
+            </div>
+            <span class="hidden sm:inline text-slate-300">|</span>
+            <div class="flex items-center gap-2">
+              <i data-lucide="map-pin" class="w-4 h-4 text-brand-600"></i>
+              <span>Centro — Muriaé/MG</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Imagem Hero -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/4.5] bg-slate-200">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80" 
+                 alt="Consultório odontológico moderno" 
+                 class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-900/60 via-transparent to-transparent"></div>
+            
+            <!-- Card Flutuante na Foto -->
+            <div class="absolute bottom-5 left-5 right-5 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-slate-100 flex items-center gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                <i data-lucide="calendar-check" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-emerald-700">Atendimento Ágil</p>
+                <p class="text-sm font-bold text-navy-900">Resposta rápida e agendamento direto no WhatsApp</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FAIXA DE DESTAQUES / DIFERENCIAIS -->
+  <section class="bg-navy-900 text-white py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-brand-500/20 text-brand-400 flex items-center justify-center shrink-0">
+            <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Atendimento Sem Dor e Humanizado</h3>
+            <p class="text-sm text-slate-300 mt-1">Protocolos modernos de anestesia e acolhimento para você se sentir seguro em cada consulta.</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-brand-500/20 text-brand-400 flex items-center justify-center shrink-0">
+            <i data-lucide="siren" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Urgência e Horários Flexíveis</h3>
+            <p class="text-sm text-slate-300 mt-1">Dor de dente não espera. Suporte ágil para encaixes de emergência e plantão especializado.</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-brand-500/20 text-brand-400 flex items-center justify-center shrink-0">
+            <i data-lucide="award" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg">Equipe Multidisciplinar</h3>
+            <p class="text-sm text-slate-300 mt-1">Todas as especialidades odontológicas reunidas em um só lugar com diagnóstico integrado.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ESPECIALIDADES / TRATAMENTOS -->
+  <section id="especialidades" class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-brand-600 font-bold text-sm uppercase tracking-wider">Especialidades</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Tratamentos completos para transformar o seu sorriso</h2>
+        <p class="text-slate-600 mt-4 text-base">Soluções odontológicas modernas com planejamento individualizado para saúde, estética e função mastigatória.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Card 1 -->
+        <div class="group bg-slate-50 hover:bg-white rounded-3xl p-7 border border-slate-200/80 hover:border-brand-300 hover:shadow-xl transition">
+          <div class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-700 flex items-center justify-center mb-5 group-hover:bg-brand-600 group-hover:text-white transition">
+            <i data-lucide="anchor" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy-900 mb-2">Implantes Dentários</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">Reabilitação oral completa com tecnologia avançada para devolver firmeza, conforto e estética natural ao seu sorriso.</p>
+          <a href="https://wa.me/5532999990000?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20Implantes%20Dent%C3%A1rios." target="_blank" rel="noopener"
+             class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-600">
+            <span>Agendar avaliação</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="group bg-slate-50 hover:bg-white rounded-3xl p-7 border border-slate-200/80 hover:border-brand-300 hover:shadow-xl transition">
+          <div class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-700 flex items-center justify-center mb-5 group-hover:bg-brand-600 group-hover:text-white transition">
+            <i data-lucide="sparkles" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy-900 mb-2">Estética e Lentes de Contato</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">Clareamento a laser, facetas em porcelana e resina composta para harmonizar cor e formato dos dentes com naturalidade.</p>
+          <a href="https://wa.me/5532999990000?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20Est%C3%A9tica%20Dental." target="_blank" rel="noopener"
+             class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-600">
+            <span>Agendar avaliação</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="group bg-slate-50 hover:bg-white rounded-3xl p-7 border border-slate-200/80 hover:border-brand-300 hover:shadow-xl transition">
+          <div class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-700 flex items-center justify-center mb-5 group-hover:bg-brand-600 group-hover:text-white transition">
+            <i data-lucide="smile" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy-900 mb-2">Ortodontia e Alinhadores</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">Aparelhos ortodônticos modernos e alinhadores estéticos invisíveis para corrigir o alinhamento com máximo conforto.</p>
+          <a href="https://wa.me/5532999990000?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20Ortodontia." target="_blank" rel="noopener"
+             class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-600">
+            <span>Agendar avaliação</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="group bg-slate-50 hover:bg-white rounded-3xl p-7 border border-slate-200/80 hover:border-brand-300 hover:shadow-xl transition">
+          <div class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-700 flex items-center justify-center mb-5 group-hover:bg-brand-600 group-hover:text-white transition">
+            <i data-lucide="shield" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy-900 mb-2">Endodontia (Tratamento de Canal)</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">Instrumentação rotatória moderna para tratamentos rápidos, precisos e sem desconforto, salvando a estrutura do dente.</p>
+          <a href="https://wa.me/5532999990000?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20Endodontia." target="_blank" rel="noopener"
+             class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-600">
+            <span>Agendar avaliação</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="group bg-slate-50 hover:bg-white rounded-3xl p-7 border border-slate-200/80 hover:border-brand-300 hover:shadow-xl transition">
+          <div class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-700 flex items-center justify-center mb-5 group-hover:bg-brand-600 group-hover:text-white transition">
+            <i data-lucide="layers" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy-900 mb-2">Próteses e Cirurgias</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">Próteses fixas, removíveis, extração de sisos e cirurgias orais menores com acompanhamento pós-operatório próximo.</p>
+          <a href="https://wa.me/5532999990000?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20Pr%C3%B3teses%20e%20Cirurgias." target="_blank" rel="noopener"
+             class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-600">
+            <span>Agendar avaliação</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="group bg-slate-50 hover:bg-white rounded-3xl p-7 border border-slate-200/80 hover:border-brand-300 hover:shadow-xl transition">
+          <div class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-700 flex items-center justify-center mb-5 group-hover:bg-brand-600 group-hover:text-white transition">
+            <i data-lucide="stethoscope" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy-900 mb-2">Clínica Geral e Prevenção</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">Profilaxia (limpeza profunda), restaurações estéticas, check-up preventivo e atendimento de urgência odontológica.</p>
+          <a href="https://wa.me/5532999990000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20de%20Cl%C3%ADnica%20Geral." target="_blank" rel="noopener"
+             class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-600">
+            <span>Agendar avaliação</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. BANNER URGÊNCIA / PLANTÃO -->
+  <section class="py-14 bg-gradient-to-r from-brand-700 to-teal-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+      <div class="space-y-2 text-center lg:text-left">
+        <span class="inline-block bg-white/15 text-teal-100 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">Atendimento Prioritário</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold">Está com dor de dente ou precisa de atendimento urgente?</h2>
+        <p class="text-teal-100 text-base max-w-2xl">Nossa equipe possui horários reservados para emergências odontológicas e plantão em Muriaé. Fale agora direto com nossa recepção.</p>
+      </div>
+      <a href="https://wa.me/5532999990000?text=Ol%C3%A1!%20Preciso%20de%20um%20atendimento%20odontol%C3%B3gico%20de%20urg%C3%AAncia." target="_blank" rel="noopener"
+         class="shrink-0 inline-flex items-center gap-2.5 bg-white text-brand-900 hover:bg-brand-50 font-extrabold px-7 py-4 rounded-2xl shadow-xl transition transform hover:scale-105">
+        <i data-lucide="phone-call" class="w-5 h-5 text-emerald-600"></i>
+        <span>Chamar Urgência no WhatsApp</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 6. SOBRE A CLÍNICA -->
+  <section id="sobre" class="py-20 lg:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="grid grid-cols-2 gap-4">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=600&q=80" alt="Recepção moderna da clínica" class="rounded-3xl shadow-lg object-cover h-72 w-full">
+          <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80" alt="Equipamentos odontológicos" class="rounded-3xl shadow-lg object-cover h-72 w-full mt-8">
+        </div>
+
+        <div class="space-y-6">
+          <span class="text-brand-600 font-bold text-sm uppercase tracking-wider">Nossa Estrutura</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 leading-tight">Conforto, biossegurança e tecnologia pensando em você</h2>
+          <p class="text-slate-600 leading-relaxed">
+            Com estrutura moderna e equipamentos de última geração, nossa clínica oferece um ambiente acolhedor e seguro para transformar a sua saúde bucal. Priorizamos diagnósticos precisos, explicação clara de cada etapa do tratamento e pontualidade no atendimento.
+          </p>
+
+          <ul class="space-y-3 text-sm font-semibold text-slate-700">
+            <li class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center"><i data-lucide="check" class="w-4 h-4"></i></span>
+              Ambiente climatizado, moderno e de fácil acesso no Centro
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center"><i data-lucide="check" class="w-4 h-4"></i></span>
+              Rigoroso protocolo de esterilização e biossegurança
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center"><i data-lucide="check" class="w-4 h-4"></i></span>
+              Condições facilitadas de pagamento e acompanhamento personalizado
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CORPO CLÍNICO -->
+  <section id="equipe" class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-brand-600 font-bold text-sm uppercase tracking-wider">Corpo Clínico</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Especialistas dedicados ao seu bem-estar</h2>
+        <p class="text-slate-600 mt-3">Profissionais qualificados e em constante atualização para entregar resultados seguros e duradouros.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Profissional 1 -->
+        <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200/80 text-center p-6 hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=500&q=80" alt="Dr. Rafael Mendes" class="w-32 h-32 rounded-full object-cover mx-auto border-4 border-white shadow-md">
+          <h3 class="text-xl font-bold text-navy-900 mt-5">Dr. Rafael Mendes</h3>
+          <p class="text-xs font-bold text-brand-600 uppercase tracking-wider mt-1">CRO-MG 00.000</p>
+          <p class="text-sm text-slate-600 mt-2">Implantodontia e Reabilitação Oral</p>
+        </div>
+
+        <!-- Profissional 2 -->
+        <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200/80 text-center p-6 hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=500&q=80" alt="Dra. Camila Nogueira" class="w-32 h-32 rounded-full object-cover mx-auto border-4 border-white shadow-md">
+          <h3 class="text-xl font-bold text-navy-900 mt-5">Dra. Camila Nogueira</h3>
+          <p class="text-xs font-bold text-brand-600 uppercase tracking-wider mt-1">CRO-MG 00.000</p>
+          <p class="text-sm text-slate-600 mt-2">Endodontia (Canal) e Clínica Geral</p>
+        </div>
+
+        <!-- Profissional 3 -->
+        <div class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-200/80 text-center p-6 hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=500&q=80" alt="Dra. Juliana Martins" class="w-32 h-32 rounded-full object-cover mx-auto border-4 border-white shadow-md">
+          <h3 class="text-xl font-bold text-navy-900 mt-5">Dra. Juliana Martins</h3>
+          <p class="text-xs font-bold text-brand-600 uppercase tracking-wider mt-1">CRO-MG 00.000</p>
+          <p class="text-sm text-slate-600 mt-2">Estética Dental, Lentes e Prótese</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. AVALIAÇÕES DO GOOGLE -->
+  <section id="avaliacoes" class="py-20 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-brand-600 font-bold text-sm uppercase tracking-wider">Depoimentos</span>
+        <h2 class="text-3xl font-extrabold text-navy-900 mt-2">O que nossos pacientes dizem no Google</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200/70">
+          <div class="flex text-amber-400 mb-3">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+          </div>
+          <p class="text-slate-600 text-sm leading-relaxed">"Atendimento impecável desde a recepção até o consultório. Fiz meu tratamento de canal sem sentir absolutamente nada de dor. Recomendo demais em Muriaé!"</p>
+          <p class="font-bold text-navy-900 text-sm mt-4">— Fernanda Oliveira</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200/70">
+          <div class="flex text-amber-400 mb-3">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+          </div>
+          <p class="text-slate-600 text-sm leading-relaxed">"Clínica super moderna, limpa e pontual. Consegui encaixe rápido no sábado quando quebrei um dente e fui muito bem atendido por toda a equipe."</p>
+          <p class="font-bold text-navy-900 text-sm mt-4">— Carlos Eduardo Silva</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200/70">
+          <div class="flex text-amber-400 mb-3">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+          </div>
+          <p class="text-slate-600 text-sm leading-relaxed">"Fiz clareamento e restaurações estéticas e o resultado ficou super natural. Explicam tudo com muita paciência e transparência."</p>
+          <p class="font-bold text-navy-900 text-sm mt-4">— Mariana Costa</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. LOCALIZAÇÃO, HORÁRIOS E CONTATO -->
+  <section id="localizacao" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-navy-900 rounded-3xl overflow-hidden shadow-2xl grid lg:grid-cols-12">
+        <div class="lg:col-span-6 p-8 sm:p-12 text-white space-y-6">
+          <span class="text-brand-400 font-bold text-xs uppercase tracking-wider">Onde Estamos</span>
+          <h2 class="text-3xl font-extrabold">Agende sua visita em Muriaé</h2>
+          <p class="text-slate-300 text-sm">Fácil localização no Centro, com atendimento agendado e suporte para urgências.</p>
+
+          <div class="space-y-4 pt-2 text-sm">
+            <div class="flex items-start gap-3.5">
+              <i data-lucide="map-pin" class="w-5 h-5 text-brand-400 shrink-0 mt-0.5"></i>
+              <div>
+                <p class="font-bold text-white">Endereço</p>
+                <p class="text-slate-300">Av. Principal, 500 — Centro, Muriaé - MG</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <i data-lucide="clock" class="w-5 h-5 text-brand-400 shrink-0 mt-0.5"></i>
+              <div>
+                <p class="font-bold text-white">Horário de Funcionamento</p>
+                <p class="text-slate-300">Segunda a Sexta: 08h às 18h | Sábado: 08h às 13h</p>
+                <p class="text-emerald-400 text-xs font-semibold mt-0.5">• Atendimento de Urgência / Plantão sob consulta</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <i data-lucide="phone" class="w-5 h-5 text-brand-400 shrink-0 mt-0.5"></i>
+              <div>
+                <p class="font-bold text-white">WhatsApp e Telefone</p>
+                <p class="text-slate-300">(32) 99999-0000</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4">
+            <a href="https://wa.me/5532999990000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20cl%C3%ADnica." target="_blank" rel="noopener"
+               class="inline-flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-7 py-4 rounded-2xl shadow-lg transition">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <span>Falar com a Recepção Agora</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mapa Embed Muriaé -->
+        <div class="lg:col-span-6 min-h-[320px] bg-slate-800">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29771.26835398916!2d-42.3852!3d-21.1306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xbcc6469492f997%3A0x600b2d474518c26!2sMuria%C3%A9%2C%20MG!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+            class="w-full h-full border-0 grayscale contrast-110" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FOOTER COM CRÉDITO MXDIGITAL -->
+  <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <p>© 2026 <strong class="text-white">OdontoPrime Odontologia Especializada</strong>. Todos os direitos reservados.</p>
+      <p>
+        Projeto demonstrativo desenvolvido por 
+        <a href="https://wa.me/5532999990000?text=Ol%C3%A1%20Marcos!%20Vi%20o%20modelo%20de%20site%20para%20cl%C3%ADnicas%20e%20quero%20saber%20mais%20para%20a%20minha." target="_blank" rel="noopener" class="text-brand-400 hover:underline font-bold">
+          MXDIGITAL AUTOMATIZE
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- 11. BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://wa.me/5532999990000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"
+     class="fixed bottom-6 right-6 z-50 bg-emerald-600 hover:bg-emerald-500 text-white p-4 rounded-full shadow-2xl shadow-emerald-600/40 transition transform hover:scale-110 flex items-center gap-2">
+    <i data-lucide="message-circle" class="w-6 h-6"></i>
+    <span class="hidden sm:inline text-sm font-bold pr-1">Agendar Agora</span>
+  </a>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
